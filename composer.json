@@ -1,0 +1,34 @@
+{
+    "name": "vicmescan/vic-dark-login",
+    "description": "Dark theme for the Shopware administration login page",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Vicmescan",
+            "homepage": "https://github.com/Vicmescan"
+        }
+    ],
+    "require": {
+        "shopware/core": "~6.7.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "Vic\\DarkLogin\\VicDarkLogin",
+        "label": {
+            "de-DE": "Dunkles Login-Theme",
+            "en-GB": "Dark Login Theme",
+            "es-ES": "Tema oscuro para el login"
+        },
+        "description": {
+            "de-DE": "Dunkles Farbschema für die Shopware-Admin-Login-Seite.",
+            "en-GB": "Dark color scheme for the Shopware administration login page.",
+            "es-ES": "Esquema de colores oscuros para la página de login del admin de Shopware."
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Vic\\DarkLogin\\": "src/"
+        }
+    }
+}
